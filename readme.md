@@ -64,7 +64,7 @@
 
 | Главное меню | Игровой процесс | Редактор уровней |
 |:---:|:---:|:---:|
-| ![Menu](docs/screenshots/menu.png) | ![Game](docs/screenshots/game.png) | ![Editor](docs/screenshots/editor.png) |
+| ![Menu](menu.png) | ![Game](game.png) | ![Editor](editor.png) |
 
 ---
 
